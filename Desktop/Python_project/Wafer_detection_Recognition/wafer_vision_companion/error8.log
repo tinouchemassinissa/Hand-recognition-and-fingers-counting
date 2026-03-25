@@ -1,0 +1,39 @@
+﻿py : 2026-03-24 09:57:17,411 
+- INFO - Initialized single 
+session log at: data\logs\sess
+ion_log_20260324_095717.csv
+At line:1 char:1
++ py main.py > error.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo            
+  : NotSpecified:     
+(2026-03-24 09:5...0    
+324_095717.csv:Strin    g) 
+[], RemoteExcepti    on
+    + FullyQualifiedErro    
+rId : NativeCommandE    rror
+ 
+Traceback (most recent call 
+last):
+  File "C:\Users\mtinouche\Des
+ktop\Python_project\Wafer_dete
+ction_Recognition\wafer_vision
+_companion\main.py", line 
+171, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\mtinouche\Des
+ktop\Python_project\Wafer_dete
+ction_Recognition\wafer_vision
+_companion\main.py", line 
+166, in main
+    window.setTitle("Wafer 
+Vision Companion - 
+Professional Mode")
+    ^^^^^^^^^^^^^^^
+AttributeError: 
+'WaferVisionApp' object has 
+no attribute 'setTitle'. Did 
+you mean: 'setStyle'?
+QThread: Destroyed while 
+thread '' is still running

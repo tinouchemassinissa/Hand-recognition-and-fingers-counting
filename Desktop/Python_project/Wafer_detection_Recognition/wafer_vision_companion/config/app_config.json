@@ -1,0 +1,39 @@
+{
+  "camera": {
+    "default_index": 0,
+    "fallback_indices": [1, 2, 3],
+    "preview_size": [640, 480],
+    "processing_size": [640, 480],
+    "frame_rate_cap": 30
+  },
+  "vision": {
+    "contour": {
+      "min_area": 1000,
+      "max_area_ratio": 0.8,
+      "min_circularity": 0.40,
+      "target_circularity": 0.85
+    },
+    "geometry": {
+      "center_tolerance_px": 50,
+      "edge_clipping_tolerance_px": 5
+    },
+    "scoring_weights": {
+      "area_quality": 0.3,
+      "circularity_quality": 0.4,
+      "center_bias": 0.2,
+      "size_plausibility": 0.1,
+      "edge_penalty": 0.5
+    },
+    "preprocessing": {
+      "blur_kernel_size": 5,
+      "threshold_mode": "OTSU",
+      "threshold_value": 0
+    }
+  },
+  "storage": {
+    "capture_folder": "data/captures",
+    "overlay_folder": "data/overlays",
+    "log_folder": "data/logs",
+    "save_overlay_default": true
+  }
+}

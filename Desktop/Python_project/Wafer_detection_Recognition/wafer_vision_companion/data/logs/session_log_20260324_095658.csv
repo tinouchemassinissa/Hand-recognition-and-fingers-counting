@@ -1,0 +1,1 @@
+timestamp,camera_index,wafer_detected,detection_status,center_status,clipped_status,contour_area,circularity,centroid_x,centroid_y,offset_x,offset_y,mean_r,mean_g,mean_b,mean_h,mean_s,mean_v,brightness,color_label,raw_image_path,overlay_image_path

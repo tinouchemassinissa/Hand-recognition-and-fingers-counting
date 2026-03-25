@@ -1,0 +1,4 @@
+timestamp,camera_index,wafer_detected,detection_status,center_status,clipped_status,contour_area,circularity,centroid_x,centroid_y,offset_x,offset_y,mean_r,mean_g,mean_b,mean_h,mean_s,mean_v,brightness,color_label,raw_image_path,overlay_image_path
+20260324_101045_476,0,False,No Wafer Detected,N/A,False,0.00,0.0000,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,None,data\captures\raw_20260324_101045_476.jpg,data\overlays\overlay_20260324_101045_476.jpg
+20260324_101954_894,0,False,No Wafer Detected,N/A,False,0.00,0.0000,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,None,data\captures\raw_20260324_101954_894.jpg,data\overlays\overlay_20260324_101954_894.jpg
+20260324_101955_153,0,False,No Wafer Detected,N/A,False,0.00,0.0000,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,None,data\captures\raw_20260324_101955_153.jpg,data\overlays\overlay_20260324_101955_153.jpg

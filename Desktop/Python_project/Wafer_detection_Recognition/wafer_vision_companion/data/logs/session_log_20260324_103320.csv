@@ -1,0 +1,2 @@
+timestamp,camera_index,wafer_detected,detection_status,center_status,clipped_status,contour_area,circularity,centroid_x,centroid_y,offset_x,offset_y,mean_r,mean_g,mean_b,mean_h,mean_s,mean_v,brightness,color_label,raw_image_path,overlay_image_path
+20260324_103551_131,0,True,Wafer Found (Low Confidence),Off-Center,False,1313.50,0.4130,193,157,-127,83,87.0,77.8,87.1,130.6,40.4,91.8,91.8,Mixed / Unknown,data\captures\raw_20260324_103551_131.jpg,data\overlays\overlay_20260324_103551_131.jpg
